@@ -1,0 +1,113 @@
+/* Cosmotrix - futuristic theme */
+* { box-sizing: border-box; }
+html,body { height: 100%; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Orbitron', sans-serif;
+  color: #e9f7ff;
+  background: #000;
+  overflow-x: hidden;
+}
+
+/* Canvas background */
+#cosmic-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  display: block;
+  background: radial-gradient(circle at 20% 10%, #021025 0%, #000011 40%, #000000 100%);
+}
+
+/* Main container */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 24px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Header */
+header { text-align: center; margin-bottom: 30px; }
+h1 {
+  margin: 0;
+  font-size: 46px;
+  color: #00ffe7;
+  background: linear-gradient(90deg, #00ffe7, #a100ff, #ff3ec9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 18px rgba(0,255,231,0.07);
+}
+.tagline {
+  margin-top: 8px;
+  color: #cfefff;
+  opacity: 0.95;
+  font-size: 14px;
+}
+
+/* Sections */
+section { margin-top: 48px; }
+h2 {
+  font-size: 22px;
+  margin: 0 0 16px 0;
+  color: #ff6ef5;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-left: 4px solid rgba(255,110,245,0.25);
+  padding-left: 10px;
+}
+p { color: #dbefff; line-height: 1.6; }
+
+/* Objectives list */
+ul { padding: 0; margin: 8px 0 0 0; }
+ul li {
+  list-style: none;
+  margin: 10px 0;
+  padding: 12px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-left: 3px solid rgba(0,255,231,0.22);
+  border-radius: 6px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+ul li:hover {
+  transform: translateX(8px);
+  box-shadow: 0 8px 30px rgba(0,255,231,0.06);
+}
+
+/* Accordion */
+.accordion { margin: 12px 0; border-radius: 8px; overflow: hidden; }
+.accordion-header {
+  padding: 14px 16px;
+  font-weight: 700;
+  background: rgba(255,255,255,0.03);
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.accordion-header:hover { background: rgba(0,255,231,0.06); }
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.36s ease, padding 0.3s ease;
+  padding: 0 16px;
+  background: rgba(255,255,255,0.02);
+}
+.accordion.open .accordion-content { padding: 12px 16px; }
+
+/* Footer */
+footer {
+  margin-top: 60px;
+  text-align: center;
+  color: #95a0b3;
+  font-size: 13px;
+  padding-bottom: 20px;
+  border-top: 1px solid rgba(255,255,255,0.03);
+}
+
+/* Small screens */
+@media (max-width: 600px) {
+  h1 { font-size: 32px; }
+  .container { padding: 36px 16px; }
+}
